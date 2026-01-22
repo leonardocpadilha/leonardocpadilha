@@ -2,7 +2,7 @@
 
 **`TSI - UTFPR`**
 
-Me chamo Leonardo Correa Padilha, tenho 24 anos e sou natural de Guarapuava - Paraná. Sou estudante de Tecnologia em Sistemas para Internet, com foco em desenvolvimento web. Possuo conhecimentos em HTML, CSS, lógica de programação, ambiente Linux, uso de terminal e versionamento com Git/GitHub. Atualmente, estou me aprofundando em JavaScript, buscando fortalecer minha base em programação e no desenvolvimento front-end.
+Me chamo Leonardo Correa Padilha, tenho 24 anos e sou natural de Guarapuava/PR. Sou estudante de Tecnologia em Sistemas para Internet na Universidade Tecnológica Federal do Paraná. Possuo conhecimentos em HTML, CSS, lógica de programação, ambiente Linux, uso de terminal e versionamento com Git/GitHub. Atualmente, estou me aprofundando em JavaScript, buscando fortalecer minha base em programação e no desenvolvimento front-end.
 
 <div>
   <a href="https://www.instagram.com/leonardocpadilha/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
